@@ -11,7 +11,7 @@
 		A10000000000000000000002 /* Views.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000002 /* Views.swift */; };
 		A10000000000000000000003 /* Store.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000003 /* Store.swift */; };
 		A10000000000000000000004 /* Config.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000004 /* Config.swift */; };
-		A10000000000000000000004 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000004 /* Assets.xcassets */; };
+		A10000000000000000000006 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000006 /* Assets.xcassets */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -19,7 +19,7 @@
 		A20000000000000000000002 /* Views.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Views.swift; sourceTree = "<group>"; };
 		A20000000000000000000003 /* Store.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Store.swift; sourceTree = "<group>"; };
 		A20000000000000000000004 /* Config.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Config.swift; sourceTree = "<group>"; };
-		A20000000000000000000004 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A20000000000000000000006 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		A20000000000000000000005 /* AHAStore.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AHAStore.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -49,7 +49,7 @@
 				A20000000000000000000002 /* Views.swift */,
 				A20000000000000000000003 /* Store.swift */,
 				A20000000000000000000004 /* Config.swift */,
-				A20000000000000000000004 /* Assets.xcassets */,
+				A20000000000000000000006 /* Assets.xcassets */,
 			);
 			path = AHAStore;
 			sourceTree = "<group>";
@@ -120,7 +120,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				A10000000000000000000004 /* Assets.xcassets in Resources */,
+				A10000000000000000000006 /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
