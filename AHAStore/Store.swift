@@ -48,7 +48,7 @@ final class Store: ObservableObject {
             }
             idToken = token; uid = localId; userEmail = email
             await loadAll()
-        } catch { error = "تعذر الاتصال، تحقق من الإنترنت" }
+        } catch { self.error = "تعذر الاتصال، تحقق من الإنترنت" }
         busy = false
     }
     func signOut() { uid = ""; idToken = ""; services = []; orders = [] }
