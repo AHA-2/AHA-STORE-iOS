@@ -1,12 +1,25 @@
 import Foundation
 
+/// إعدادات التطبيق: غلاف WKWebView يحمّل الموقع الحي مباشرة،
+/// فأي تغيير بالموقع (خدمات، ثيم الأدمن، إعدادات، رقم حساب التعبئة)
+/// ينعكس بالتطبيق فوراً دون تحديث التطبيق.
 enum Config {
-    static let storeURL = "https://ahastore.pages.dev"
-    static let assistantURL = "https://ahastore.pages.dev/api/assistant"
-    static let apiKey = "AIzaSyAlm8Q_jpQd5-Ec9k9EAvJDFeKAEh5Klgw"
-    static let authDomain = "alhemdani-store.firebaseapp.com"
-    static let projectId = "alhemdani-store"
-    static let storageBucket = "alhemdani-store.firebasestorage.app"
-    static let messagingSenderId = "439963778199"
-    static let appId = "1:439963778199:web:197c9c6b8b09a0a790fdd2"
+    /// الموقع الحي — نفس واجهة الموبايل بكل قوائمها وخياراتها وانتقالاتها.
+    static let storeURL = URL(string: "https://ahastore.pages.dev")!
+
+    /// نطاقات تبقى داخل التطبيق (الموقع وتسجيل الدخول).
+    static let internalHosts: Set<String> = [
+        "ahastore.pages.dev",
+        "alhemdani-store.firebaseapp.com",
+        "accounts.google.com"
+    ]
+
+    /// فحص تحديث التطبيق نفسه من إصدارات GitHub.
+    static let latestReleaseAPI = URL(string: "https://api.github.com/repos/AHA-2/AHA-STORE-iOS/releases/latest")!
+
+    /// امتدادات تُنزَّل داخل التطبيق بدل فتحها بالمتصفح.
+    static let downloadableExtensions: Set<String> = [
+        "zip", "rar", "7z", "exe", "ipa", "apk", "pdf",
+        "bin", "img", "tar", "gz", "dmg", "msi", "txt"
+    ]
 }
